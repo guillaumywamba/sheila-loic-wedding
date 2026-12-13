@@ -180,6 +180,22 @@
       },
       {
         "id": "tier-2",
+        "priceRange": "",
+        "hotels": [
+          {
+            "name": "",
+            "address": "",
+            "mapsUrl": ""
+          },
+          {
+            "name": "",
+            "address": "",
+            "mapsUrl": ""
+          }
+        ]
+      },
+      {
+        "id": "tier-3",
         "priceRange": "45.000 - 55.000 FCFA",
         "hotels": [
           {
@@ -191,22 +207,6 @@
             "name": "Saphir Group",
             "address": "Situé à Makepe petit pays, Derrière Ecole russe",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Saphir+Group+Makepe+Douala"
-          }
-        ]
-      },
-      {
-        "id": "tier-3",
-        "priceRange": "60.000 - 100.000 FCFA",
-        "hotels": [
-          {
-            "name": "La Folie Douce",
-            "address": "Situé à Santa Lucia Bonamoussadi",
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=La+Folie+Douce+Santa+Lucia+Bonamoussadi+Douala"
-          },
-          {
-            "name": "T SQUARE Residence",
-            "address": "Situé à Yapaki Bonamoussadi",
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=T+SQUARE+Residence+Yapaki+Bonamoussadi"
           }
         ]
       },
