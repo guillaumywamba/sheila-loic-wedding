@@ -290,7 +290,7 @@
   "gifts": {
     "title": "Services & Cadeaux",
     "message": "",
-    "noPhysicalGiftsNote": "Sheila et Loïc préfèrent ne pas recevoir de cadeaux physiques : la célébration se déroule au Cameroun alors qu’ils vivent en Europe, et le retour avec des bagages supplémentaires est limité par les quotas de poids autorisés en avion. Une urne sera disponible au courant de la soirée; Un don via les options ci-dessous nous touchera tout autant — merci pour votre compréhension et votre générosité.",
+    "noPhysicalGiftsNote": "Sheila et Loïc préfèrent ne pas recevoir de cadeaux physiques : la célébration se déroule au Cameroun alors qu’ils vivent en Europe, et le retour avec des bagages supplémentaires est limité par les quotas de poids autorisés en avion. Une urne sera disponible au courant de la soirée; un don via les options ci-dessous nous touchera tout autant — merci pour votre compréhension et votre générosité.",
     "paymentMethods": [
       {
         "id": "paypal",
