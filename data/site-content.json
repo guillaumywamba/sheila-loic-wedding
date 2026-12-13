@@ -311,21 +311,21 @@
         "id": "rib",
         "title": "RIB / Virement bancaire",
         "details": "IBAN : FR76 3000 4006 5800 0033 2986 819\nBIC : BNPAFRPPXXX\nTitulaire : Sheila & Loïc",
-        "qrCodeUrl": "",
+        "qrCodeUrl": "https://xnjkqne9jtagvgnv.public.blob.vercel-storage.com/gifts/1797183383505-IMG_7872.jpeg",
         "linkUrl": ""
       },
       {
         "id": "orange-money",
         "title": "Orange Money Cameroun",
-        "details": "Numéro : …\nNom : …",
-        "qrCodeUrl": "",
+        "details": "Numéro : +237677489624\nNom : TCHAKOUNTE NGASSA Cyrille",
+        "qrCodeUrl": "https://xnjkqne9jtagvgnv.public.blob.vercel-storage.com/gifts/1797183356515-IMG_7869.jpeg",
         "linkUrl": ""
       },
       {
         "id": "mtn-money",
         "title": "MTN Mobile Money Cameroun",
-        "details": "Numéro : …\nNom : …",
-        "qrCodeUrl": "",
+        "details": "Numéro : +237695701081\nNom : WAMBA GNITEDEMG Paola",
+        "qrCodeUrl": "https://xnjkqne9jtagvgnv.public.blob.vercel-storage.com/gifts/1797183369426-IMG_7870.jpeg",
         "linkUrl": ""
       }
     ],
