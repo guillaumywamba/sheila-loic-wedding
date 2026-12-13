@@ -164,12 +164,12 @@
     "tiers": [
       {
         "id": "tier-1",
-        "priceRange": "",
+        "priceRange": "10.000 - 30.000 FCFA",
         "hotels": [
           {
-            "name": "",
-            "address": "",
-            "mapsUrl": ""
+            "name": "MEL HOUSE",
+            "address": "Makepe Patrick Mboma, à 2 pas du parcours vita.",
+            "mapsUrl": "https://vt.tiktok.com/ZSGBkyYNE/"
           },
           {
             "name": "",
