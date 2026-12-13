@@ -196,33 +196,33 @@
       },
       {
         "id": "tier-3",
-        "priceRange": "45.000 - 55.000 FCFA",
+        "priceRange": "",
         "hotels": [
           {
-            "name": "T SQUARE Residence",
-            "address": "Situé à Rond Poulin Makepe",
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=T+SQUARE+Residence+Rond+Poulin+Makepe"
+            "name": "",
+            "address": "",
+            "mapsUrl": ""
           },
           {
-            "name": "Saphir Group",
-            "address": "Situé à Makepe petit pays, Derrière Ecole russe",
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Saphir+Group+Makepe+Douala"
+            "name": "",
+            "address": "",
+            "mapsUrl": ""
           }
         ]
       },
       {
         "id": "tier-4",
-        "priceRange": "120.000 - 200.000 FCFA",
+        "priceRange": "",
         "hotels": [
           {
-            "name": "T SQUARE Residence",
-            "address": "Situé à Rond Poulin Makepe",
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=T+SQUARE+Residence+Rond+Poulin+Makepe"
+            "name": "",
+            "address": "",
+            "mapsUrl": ""
           },
           {
-            "name": "Saphir Group",
-            "address": "Situé à Makepe petit pays, Derrière Ecole russe",
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Saphir+Group+Makepe+Douala"
+            "name": "",
+            "address": "",
+            "mapsUrl": ""
           }
         ]
       }
