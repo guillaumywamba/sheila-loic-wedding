@@ -310,7 +310,7 @@
       {
         "id": "rib",
         "title": "RIB / Virement bancaire",
-        "details": "IBAN : …\nBIC : …\nTitulaire : Sheila & Loïc",
+        "details": "IBAN : FR76 3000 4006 5800 0033 2986 819\nBIC : BNPAFRPPXXX\nTitulaire : Sheila & Loïc",
         "qrCodeUrl": "",
         "linkUrl": ""
       },
